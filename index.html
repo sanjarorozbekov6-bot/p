@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Меню</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <div class="header-inner">
+      <a class="brand" href="#">Меню</a>
+      <button class="cart-button" type="button" aria-label="Открыть корзину">
+        Корзина <span class="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <p class="eyebrow">Доставка за 30–45 минут</p>
+      <h1>Что хотите заказать?</h1>
+    </section>
+
+    <nav class="categories" aria-label="Категории меню">
+      <button class="category active" type="button" data-category="all">Все</button>
+      <button class="category" type="button" data-category="pizza">Пицца</button>
+      <button class="category" type="button" data-category="burgers">Бургеры</button>
+      <button class="category" type="button" data-category="drinks">Напитки</button>
+    </nav>
+
+    <section class="products" aria-live="polite">
+      <article class="product" data-category="pizza">
+        <div class="product-image pizza-1">Пицца</div>
+        <div class="product-info">
+          <h2>Маргарита</h2>
+          <p>Томаты, моцарелла и базилик</p>
+          <div class="product-footer">
+            <strong>890 сом</strong>
+            <button class="add-button" type="button" data-name="Маргарита" data-price="890">Добавить</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product" data-category="pizza">
+        <div class="product-image pizza-2">Пицца</div>
+        <div class="product-info">
+          <h2>Пепперони</h2>
+          <p>Пепперони, моцарелла и томатный соус</p>
+          <div class="product-footer">
+            <strong>990 сом</strong>
+            <button class="add-button" type="button" data-name="Пепперони" data-price="990">Добавить</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product" data-category="burgers">
+        <div class="product-image burger-1">Бургер</div>
+        <div class="product-info">
+          <h2>Классический бургер</h2>
+          <p>Говядина, сыр, салат и фирменный соус</p>
+          <div class="product-footer">
+            <strong>590 сом</strong>
+            <button class="add-button" type="button" data-name="Классический бургер" data-price="590">Добавить</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product" data-category="burgers">
+        <div class="product-image burger-2">Бургер</div>
+        <div class="product-info">
+          <h2>Двойной бургер</h2>
+          <p>Две котлеты, двойной сыр и хрустящий лук</p>
+          <div class="product-footer">
+            <strong>790 сом</strong>
+            <button class="add-button" type="button" data-name="Двойной бургер" data-price="790">Добавить</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product" data-category="drinks">
+        <div class="product-image drink-1">Напиток</div>
+        <div class="product-info">
+          <h2>Апельсиновый фреш</h2>
+          <p>Свежевыжатый сок, 300 мл</p>
+          <div class="product-footer">
+            <strong>290 сом</strong>
+            <button class="add-button" type="button" data-name="Апельсиновый фреш" data-price="290">Добавить</button>
+          </div>
+        </div>
+      </article>
+
+      <article class="product" data-category="drinks">
+        <div class="product-image drink-2">Напиток</div>
+        <div class="product-info">
+          <h2>Лимонад</h2>
+          <p>Домашний лимонад с лимоном и мятой</p>
+          <div class="product-footer">
+            <strong>310 сом</strong>
+            <button class="add-button" type="button" data-name="Лимонад" data-price="310">Добавить</button>
+          </div>
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <aside class="cart-panel" aria-hidden="true">
+    <div class="cart-backdrop"></div>
+    <div class="cart-content">
+      <div class="cart-header">
+        <h2>Корзина</h2>
+        <button class="cart-close" type="button" aria-label="Закрыть корзину">×</button>
+      </div>
+      <div class="cart-items"><p class="empty-cart">Корзина пуста</p></div>
+      <div class="cart-total">Итого: <strong>0 ₽</strong></div>
+      <button class="checkout-button" type="button" disabled>Оформить заказ</button>
+    </div>
+  </aside>
+
+  <script src="script.js"></script>
+</body>
+</html>
